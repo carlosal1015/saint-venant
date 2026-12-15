@@ -13,8 +13,8 @@ Where:
   - g > 0 is the gravitational acceleration (m/s^2).
 """
 
-import numpy as np
 import matplotlib.pyplot as plt
+import numpy as np
 
 
 def solve_linearized_riemann(
@@ -75,9 +75,17 @@ def main() -> None:
     fig, (ax_eta, ax_v) = plt.subplots(nrows=2, ncols=1, figsize=(8, 6), sharex=True)
 
     ax_eta.plot(x, eta, color="blue", linewidth=2.5, label=r"$\eta(x,t)$")
-    ax_eta.axvline(x=x0, color="gray", linestyle="--", alpha=0.7, label=r"Initial dam ($x_0=500$ m)")
+    ax_eta.axvline(
+        x=x0,
+        color="gray",
+        linestyle="--",
+        alpha=0.7,
+        label=r"Initial dam ($x_0=500$ m)",
+    )
     ax_eta.set_ylabel(r"Elevation $\eta$ (m)", fontsize=11)
-    ax_eta.set_title(rf"Exact Riemann Solution ($t = {T_out:.0f}$ s)", fontsize=13, fontweight="bold")
+    ax_eta.set_title(
+        rf"Exact Riemann Solution ($t = {T_out:.0f}$ s)", fontsize=13, fontweight="bold"
+    )
     ax_eta.grid(True, linestyle=":", alpha=0.6)
     ax_eta.legend(loc="upper right")
 

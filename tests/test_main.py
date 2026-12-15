@@ -1,6 +1,5 @@
 import numpy as np
 import pytest
-
 from src.main import solve_linearized_riemann
 
 
