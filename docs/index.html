@@ -5,7 +5,8 @@
   <meta charset="utf-8">
   <meta name="description"
     content="Linearized Saint-Venant Equations: The Riemann Problem and Characteristic Invariants.">
-  <meta name="keywords" content="Saint-Venant Equations, Shallow Water Equations, Riemann Problem, Characteristic Invariants, Hyperbolic PDEs">
+  <meta name="keywords"
+    content="Saint-Venant Equations, Shallow Water Equations, Riemann Problem, Characteristic Invariants, Hyperbolic PDEs">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Linearized Saint-Venant Equations: The Riemann Problem and Characteristic Invariants</title>
 
@@ -36,7 +37,8 @@
         <div class="columns is-centered">
           <div class="column has-text-centered">
             <h1 class="title is-2 publication-title">
-              Linearized Saint-Venant Equations: The Riemann Problem and Characteristic Invariants
+              Linearized Saint-Venant Equations:<br>
+              The Riemann Problem and Characteristic Invariants
             </h1>
             <div class="is-size-5 publication-authors">
               <span class="author-block">
@@ -48,24 +50,30 @@
             </div>
 
             <div class="is-size-5 publication-authors">
-              <span class="author-block"><sup>1</sup>Facultad de Ciencias, Universidad Nacional de Ingeniería, Perú</span><br>
-              <span class="author-block"><sup>2</sup>Facultad de Ciencias Matemáticas, Universidad Nacional Mayor de San Marcos, Perú</span>
+              <span class="author-block"><sup>1</sup>Facultad de Ciencias, Universidad Nacional de Ingeniería,
+                Perú</span><br>
+              <span class="author-block"><sup>2</sup>Facultad de Ciencias Matemáticas, Universidad Nacional Mayor de San
+                Marcos, Perú</span>
             </div>
 
             <div class="is-size-6 has-text-grey mt-2">
-              First International Symposium on Nonlinear Analysis and Differential Equations &mdash; Lima, Perú, December 15, 2026
+              <a href="https://facebook.com/GammaUNMSM" target="_blank" rel="noopener noreferrer" class="has-text-link">
+                First International Symposium on Nonlinear Analysis and Differential Equations &mdash; Lima, Peru
+                🇵🇪 December 15, 2026 <br>
+              </a>
             </div>
 
             <div class="column has-text-centered">
               <div class="publication-links">
                 <span class="link-block">
-                  <a href="../assets/poster.pdf" class="external-link button is-normal is-rounded is-dark">
+                  <a href="assets/poster.pdf" class="external-link button is-normal is-rounded is-dark">
                     <span class="icon"><i class="fas fa-file-pdf"></i></span>
                     <span>Poster (PDF)</span>
                   </a>
                 </span>
                 <span class="link-block">
-                  <a href="#" class="external-link button is-normal is-rounded is-dark" title="Beamer slides (coming soon)">
+                  <a href="#" class="external-link button is-normal is-rounded is-dark"
+                    title="Beamer slides (coming soon)">
                     <span class="icon"><i class="fas fa-chalkboard-teacher"></i></span>
                     <span>Beamer</span>
                   </a>
@@ -83,7 +91,8 @@
                   </a>
                 </span>
                 <span class="link-block">
-                  <a href="https://github.com/carlosal1015/saint-venant" class="external-link button is-normal is-rounded is-dark">
+                  <a href="https://github.com/carlosal1015/saint-venant"
+                    class="external-link button is-normal is-rounded is-dark">
                     <span class="icon"><i class="fab fa-github"></i></span>
                     <span>Code</span>
                   </a>
@@ -108,24 +117,31 @@
               and gravitational acceleration $g > 0$:
             </p>
             <p>
-              $$\frac{\partial Q}{\partial t} + A \frac{\partial Q}{\partial x} = \begin{bmatrix} 0 \\ 0 \end{bmatrix}, \quad Q = \begin{bmatrix} \eta \\ v \end{bmatrix}, \quad A = \begin{bmatrix} 0 & H \\ g & 0 \end{bmatrix},$$
+              $$\frac{\partial Q}{\partial t} + A \frac{\partial Q}{\partial x} = \begin{bmatrix} 0 \\ 0 \end{bmatrix},
+              \quad Q = \begin{bmatrix} \eta \\ v \end{bmatrix}, \quad A = \begin{bmatrix} 0 & H \\ g & 0
+              \end{bmatrix},$$
             </p>
             <p>
-              where $\eta = h - H$ is the free-surface perturbation, $h$ is the water depth, and $v$ is the depth-averaged velocity.
-              For the Riemann problem on the real line with piecewise-constant data and a single initial jump at $x = x_0$,
+              where $\eta = h - H$ is the free-surface perturbation, $h$ is the water depth, and $v$ is the
+              depth-averaged velocity.
+              For the Riemann problem on the real line with piecewise-constant data and a single initial jump at $x =
+              x_0$,
             </p>
             <p>
-              $$Q(x, 0) = \begin{cases} Q_{\text{L}}, & x < x_0, \\ Q_{\text{R}}, & x > x_0, \end{cases}$$
+              $$Q(x, 0) = \begin{cases} Q_{\text{L}}, & x < x_0, \\ Q_{\text{R}}, & x> x_0, \end{cases}$$
             </p>
             <p>
-              where $Q_{\text{L}} = (\eta_{\text{L}}, v_{\text{L}})^\top$ and $Q_{\text{R}} = (\eta_{\text{R}}, v_{\text{R}})^\top$.
+              where $Q_{\text{L}} = (\eta_{\text{L}}, v_{\text{L}})^\top$ and $Q_{\text{R}} = (\eta_{\text{R}},
+              v_{\text{R}})^\top$.
               The eigenvalues of $A$ are $\lambda_{1,2} = \mp a$, where $a = \sqrt{gH}$, with right eigenvectors
               $r_{1,2} = [1, \mp \frac{a}{H}]^\top$.
-              Decomposing the jump as $Q_{\text{R}} - Q_{\text{L}} = \delta_1 r_1 + \delta_2 r_2$ yields the unique bounded
+              Decomposing the jump as $Q_{\text{R}} - Q_{\text{L}} = \delta_1 r_1 + \delta_2 r_2$ yields the unique
+              bounded
               self-similar weak solution for this Riemann problem, with at most two waves and intermediate state
             </p>
             <p>
-              $$\eta^\ast = \frac{\eta_{\text{L}} + \eta_{\text{R}}}{2} - \frac{H}{2a}(v_{\text{R}} - v_{\text{L}}), \quad v^\ast = \frac{v_{\text{L}} + v_{\text{R}}}{2} - \frac{a}{2H}(\eta_{\text{R}} - \eta_{\text{L}}).$$
+              $$\eta^\ast = \frac{\eta_{\text{L}} + \eta_{\text{R}}}{2} - \frac{H}{2a}(v_{\text{R}} - v_{\text{L}}),
+              \quad v^\ast = \frac{v_{\text{L}} + v_{\text{R}}}{2} - \frac{a}{2H}(\eta_{\text{R}} - \eta_{\text{L}}).$$
             </p>
             <p>
               For the nonlinear equations, the Riemann invariants that remain constant along the left- and right-going
@@ -134,12 +150,16 @@
               $W_+ = v + \left(\frac{a}{H}\right)\eta$ and $W_- = v - \left(\frac{a}{H}\right)\eta$. They satisfy
             </p>
             <p>
-              $$\frac{\partial W_+}{\partial t} + a \frac{\partial W_+}{\partial x} = 0, \quad \frac{\partial W_-}{\partial t} - a \frac{\partial W_-}{\partial x} = 0,$$
+              $$\frac{\partial W_+}{\partial t} + a \frac{\partial W_+}{\partial x} = 0, \quad \frac{\partial
+              W_-}{\partial t} - a \frac{\partial W_-}{\partial x} = 0,$$
             </p>
             <p>
-              so $W_+$ and $W_-$ are transported by the opposite characteristic families along $x - at = \text{const}$ and $x + at = \text{const}$, respectively.
-              For the numerical example, take $H = 10\,\text{m}$, $g = 9.8\,\text{m/s}^2$, and $x_0 = 500\,\text{m}$, with initial data
-              $\eta_{\text{L}} = 1.0\,\text{m}$, $\eta_{\text{R}} = 0.1\,\text{m}$, and $v_{\text{L}} = v_{\text{R}} = 0.0\,\text{m/s}$.
+              so $W_+$ and $W_-$ are transported by the opposite characteristic families along $x - at = \text{const}$
+              and $x + at = \text{const}$, respectively.
+              For the numerical example, take $H = 10\,\text{m}$, $g = 9.8\,\text{m/s}^2$, and $x_0 = 500\,\text{m}$,
+              with initial data
+              $\eta_{\text{L}} = 1.0\,\text{m}$, $\eta_{\text{R}} = 0.1\,\text{m}$, and $v_{\text{L}} = v_{\text{R}} =
+              0.0\,\text{m/s}$.
               The intermediate state is $(\eta^\ast, v^\ast) \approx (0.55\,\text{m}, 0.4455\,\text{m/s})$.
               At $t = 25\,\text{s}$, the wave fronts are approximately at $252.5\,\text{m}$ and $747.5\,\text{m}$.
             </p>
@@ -153,8 +173,9 @@
     <div class="container is-max-desktop">
       <div class="hero-body has-text-centered">
         <h2 class="title is-3">Poster</h2>
-        <a href="../assets/poster.pdf">
-          <img src="../assets/poster.png" alt="Saint-Venant Poster" style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
+        <a href="assets/poster.pdf">
+          <img src="assets/poster.png" alt="Saint-Venant Poster"
+            style="max-width: 100%; height: auto; border: 1px solid #ddd; border-radius: 4px;" />
         </a>
       </div>
     </div>
@@ -163,23 +184,26 @@
   <section class="section">
     <div class="container is-max-desktop">
       <div class="has-text-centered">
-        <h2 class="title is-3">Wave Structure &amp; Phase Plane 🇵🇪</h2>
+        <h2 class="title is-3">Wave Structure &amp; Phase Plane</h2>
       </div>
       <div class="columns is-centered mt-4">
         <div class="column has-text-centered">
-          <img src="../assets/m2an_cases.png" alt="M2AN Cases" style="max-width: min(300px, 100%); height: auto;" />
+          <img src="assets/m2an_cases.png" alt="M2AN Cases" style="max-width: min(300px, 100%); height: auto;" />
           <p class="is-size-7 mt-2">Riemann problem wave cases</p>
         </div>
         <div class="column has-text-centered">
-          <img src="../assets/rarefaction_hugoniot_rarefaction.png" alt="Rarefaction and Hugoniot curves" style="max-width: min(300px, 100%); height: auto;" />
+          <img src="assets/rarefaction_hugoniot_rarefaction.png" alt="Rarefaction and Hugoniot curves"
+            style="max-width: min(300px, 100%); height: auto;" />
           <p class="is-size-7 mt-2">Rarefaction and Hugoniot loci</p>
         </div>
         <div class="column has-text-centered">
-          <img src="../assets/rarefaction_hugoniot_phase_plane.png" alt="Phase plane" style="max-width: min(300px, 100%); height: auto;" />
+          <img src="assets/rarefaction_hugoniot_phase_plane.png" alt="Phase plane"
+            style="max-width: min(300px, 100%); height: auto;" />
           <p class="is-size-7 mt-2">Phase plane representation</p>
         </div>
         <div class="column has-text-centered">
-          <img src="../assets/linearized_riemann_profile.png" alt="Linearized Riemann profile" style="max-width: min(300px, 100%); height: auto;" />
+          <img src="assets/linearized_riemann_profile.png" alt="Linearized Riemann profile"
+            style="max-width: min(300px, 100%); height: auto;" />
           <p class="is-size-7 mt-2">Linearized Riemann profile</p>
         </div>
       </div>
@@ -191,10 +215,8 @@
       <div class="hero-body has-text-centered">
         <h2 class="title is-3">Saint-Venant Equation Derivation</h2>
         <div class="publication-video">
-          <iframe width="560" height="315"
-            src="https://www.youtube-nocookie.com/embed/rO3rHm0Eo2c"
-            title="Saint-Venant Equation Derivation"
-            frameborder="0"
+          <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/rO3rHm0Eo2c"
+            title="Saint-Venant Equation Derivation" frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen>
           </iframe>
@@ -208,10 +230,8 @@
       <div class="hero-body has-text-centered">
         <h2 class="title is-3">Wave Speeds &amp; Eigenvalues Calculation</h2>
         <div class="publication-video">
-          <iframe width="560" height="315"
-            src="https://www.youtube-nocookie.com/embed/QRJlohWVyNE"
-            title="Wave Speeds and Eigenvalues Calculation"
-            frameborder="0"
+          <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/QRJlohWVyNE"
+            title="Wave Speeds and Eigenvalues Calculation" frameborder="0"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
             allowfullscreen>
           </iframe>
@@ -227,7 +247,7 @@
   title     = {Linearized Saint-Venant Equations: The Riemann Problem and Characteristic Invariants},
   author    = {Aznarán Laos, Carlos Alonso and Molina Larios, Matihus Alberth},
   booktitle = {First International Symposium on Nonlinear Analysis and Differential Equations},
-  address   = {Lima, Perú},
+  address   = {Lima, Peru},
   year      = {2026},
   month     = {December}
 }</code></pre>
@@ -235,4 +255,5 @@
   </section>
 
 </body>
+
 </html>
